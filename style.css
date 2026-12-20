@@ -260,9 +260,11 @@ a {
 }
 
 /* ===== 実績カード ===== */
-.cards {
+@media (min-width: 720px) {
+  .cards {
   display: grid;
   gap: 1.25rem;
+}
 }
 
 .card {
